@@ -8,12 +8,52 @@
       "note": "Day 1: Fly.io signup (no card, $1 credit), Sprite hackmas-1 created, GitHub connector authorized with name-prefix hackmas, agent + sweater written.",
       "prev_hash": "GENESIS",
       "entry_hash": "044ef1a23356fcce23c6732cff53b9a1c20235e6de4f1111ab01ce3a6798a8d3"
+    },
+    {
+      "entry_id": "d1-e002",
+      "timestamp_utc": "2026-12-26T10:50:20.699Z",
+      "kind": "claim_check",
+      "claim_check": {
+        "claim_source": "https://github.com/andrean9/proofgraph",
+        "receipt": {
+          "commit_openable": true,
+          "commit_url": "https://github.com/andrean9/proofgraph/commit/6733df7a696e4920a6579da549c719a7def7e804",
+          "ci_green": false,
+          "ci_url": null,
+          "demo_live": true,
+          "demo_url": "https://proofgraph.tech/proof"
+        },
+        "verdict": "COAL",
+        "reason": "Missing receipt: CI not green"
+      },
+      "prev_hash": "044ef1a23356fcce23c6732cff53b9a1c20235e6de4f1111ab01ce3a6798a8d3",
+      "entry_hash": "5d64867e5b4e94ed27f6bfca0232c46a73bc77a523dfd290a20747915b497434"
+    },
+    {
+      "entry_id": "d1-e003",
+      "timestamp_utc": "2026-12-26T10:50:30.820Z",
+      "kind": "claim_check",
+      "claim_check": {
+        "claim_source": "https://github.com/andrean9/no-receipt-no-sleigh",
+        "receipt": {
+          "commit_openable": true,
+          "commit_url": "https://github.com/andrean9/no-receipt-no-sleigh/commit/6becf635325ce6c4ad4471f216648d8bb7e87413",
+          "ci_green": true,
+          "ci_url": "https://github.com/andrean9/no-receipt-no-sleigh/actions/runs/51934446937",
+          "demo_live": true,
+          "demo_url": "https://no-receipt-no-sleigh-musang-king.vercel.app/"
+        },
+        "verdict": "PATCH_KNITTED",
+        "reason": "Commit openable, CI green, demo live."
+      },
+      "prev_hash": "5d64867e5b4e94ed27f6bfca0232c46a73bc77a523dfd290a20747915b497434",
+      "entry_hash": "a3417a131db916e7156dc263bec001a5a1bfce6d37ab4632543a99d3496e0c81"
     }
   ],
   "cover_numbers": {
-    "claims_checked": 0,
-    "patches_knitted": 0,
-    "coal": 0,
+    "claims_checked": 2,
+    "patches_knitted": 1,
+    "coal": 1,
     "unverified_claims": 0
   }
 }
