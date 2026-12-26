@@ -1,0 +1,19 @@
+{
+  "project": "NO RECEIPT, NO SLEIGH",
+  "entries": [
+    {
+      "entry_id": "d1-e001",
+      "timestamp_utc": "2026-12-26T10:23:53.482Z",
+      "kind": "build",
+      "note": "Day 1: Fly.io signup (no card, $1 credit), Sprite hackmas-1 created, GitHub connector authorized with name-prefix hackmas, agent + sweater written.",
+      "prev_hash": "GENESIS",
+      "entry_hash": "044ef1a23356fcce23c6732cff53b9a1c20235e6de4f1111ab01ce3a6798a8d3"
+    }
+  ],
+  "cover_numbers": {
+    "claims_checked": 0,
+    "patches_knitted": 0,
+    "coal": 0,
+    "unverified_claims": 0
+  }
+}
