@@ -48,12 +48,52 @@
       },
       "prev_hash": "5d64867e5b4e94ed27f6bfca0232c46a73bc77a523dfd290a20747915b497434",
       "entry_hash": "a3417a131db916e7156dc263bec001a5a1bfce6d37ab4632543a99d3496e0c81"
+    },
+    {
+      "entry_id": "d1-e004",
+      "timestamp_utc": "2026-12-31T06:10:32.791Z",
+      "kind": "claim_check",
+      "claim_check": {
+        "claim_source": "https://github.com/andrean9/no-receipt-no-sleigh",
+        "receipt": {
+          "commit_openable": true,
+          "commit_url": "https://github.com/andrean9/no-receipt-no-sleigh/commit/06a20b6609ce8dd6f2083353c49941b9f3d883f6",
+          "ci_green": true,
+          "ci_url": "https://github.com/andrean9/no-receipt-no-sleigh/actions/runs/51937112849",
+          "demo_live": true,
+          "demo_url": "https://no-receipt-no-sleigh-musang-king.vercel.app/"
+        },
+        "verdict": "PATCH_KNITTED",
+        "reason": "Commit openable, CI green, demo live."
+      },
+      "prev_hash": "a3417a131db916e7156dc263bec001a5a1bfce6d37ab4632543a99d3496e0c81",
+      "entry_hash": "c734ba741d55737c42c41fe036e3a2ca2f173031755940da31915c19ff221e96"
+    },
+    {
+      "entry_id": "d1-e005",
+      "timestamp_utc": "2026-12-31T06:10:35.471Z",
+      "kind": "claim_check",
+      "claim_check": {
+        "claim_source": "https://github.com/andrean9/proofgraph",
+        "receipt": {
+          "commit_openable": true,
+          "commit_url": "https://github.com/andrean9/proofgraph/commit/1cd1e03490c78222c8a9b946a05634a7bc58593c",
+          "ci_green": false,
+          "ci_url": null,
+          "demo_live": true,
+          "demo_url": "https://proofgraph.tech/proof"
+        },
+        "verdict": "COAL",
+        "reason": "Missing receipt: CI not green"
+      },
+      "prev_hash": "c734ba741d55737c42c41fe036e3a2ca2f173031755940da31915c19ff221e96",
+      "entry_hash": "2345489752343001cc6d38d2bcf28c449f67b3b9979b4bfae0037f5f24c36a18"
     }
   ],
   "cover_numbers": {
-    "claims_checked": 2,
-    "patches_knitted": 1,
-    "coal": 1,
+    "claims_checked": 4,
+    "patches_knitted": 2,
+    "coal": 2,
     "unverified_claims": 0
   }
 }
