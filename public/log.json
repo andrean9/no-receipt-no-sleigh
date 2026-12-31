@@ -88,12 +88,72 @@
       },
       "prev_hash": "c734ba741d55737c42c41fe036e3a2ca2f173031755940da31915c19ff221e96",
       "entry_hash": "2345489752343001cc6d38d2bcf28c449f67b3b9979b4bfae0037f5f24c36a18"
+    },
+    {
+      "entry_id": "d1-e006",
+      "timestamp_utc": "2026-12-31T06:12:04.283Z",
+      "kind": "claim_check",
+      "claim_check": {
+        "claim_source": "https://github.com/vercel/swr",
+        "receipt": {
+          "commit_openable": true,
+          "commit_url": "https://github.com/vercel/swr/commit/8148ef012fd5b317d1e8ec2da4b2ca0673f63c0f",
+          "ci_green": true,
+          "ci_url": "https://github.com/vercel/swr/actions/runs/52867002116",
+          "demo_live": true,
+          "demo_url": "https://swr.vercel.app/"
+        },
+        "verdict": "PATCH_KNITTED",
+        "reason": "Commit openable, CI green, demo live."
+      },
+      "prev_hash": "2345489752343001cc6d38d2bcf28c449f67b3b9979b4bfae0037f5f24c36a18",
+      "entry_hash": "f65f491a099da79f46e5ecb55aa9a17be5b52203cf87e3d87ba1c7ffcacfb598"
+    },
+    {
+      "entry_id": "d1-e007",
+      "timestamp_utc": "2026-12-31T06:12:09.333Z",
+      "kind": "claim_check",
+      "claim_check": {
+        "claim_source": "https://github.com/facebook/react",
+        "receipt": {
+          "commit_openable": true,
+          "commit_url": "https://github.com/facebook/react/commit/599f5cd016e136d27f191af4312be13d20284397",
+          "ci_green": true,
+          "ci_url": "https://github.com/react/react/actions/runs/52913913368",
+          "demo_live": true,
+          "demo_url": "https://react.dev/"
+        },
+        "verdict": "PATCH_KNITTED",
+        "reason": "Commit openable, CI green, demo live."
+      },
+      "prev_hash": "f65f491a099da79f46e5ecb55aa9a17be5b52203cf87e3d87ba1c7ffcacfb598",
+      "entry_hash": "80f6ad691cea3edf138a8c8fb5ae12ece91ac22eb1855be21279183a4e63de53"
+    },
+    {
+      "entry_id": "d1-e008",
+      "timestamp_utc": "2026-12-31T06:12:11.952Z",
+      "kind": "claim_check",
+      "claim_check": {
+        "claim_source": "https://github.com/torvalds/linux",
+        "receipt": {
+          "commit_openable": true,
+          "commit_url": "https://github.com/torvalds/linux/commit/f69035c81d74357401522b7e4275fa6d7f482a85",
+          "ci_green": false,
+          "ci_url": null,
+          "demo_live": true,
+          "demo_url": "https://kernel.org/"
+        },
+        "verdict": "COAL",
+        "reason": "Missing receipt: CI not green"
+      },
+      "prev_hash": "80f6ad691cea3edf138a8c8fb5ae12ece91ac22eb1855be21279183a4e63de53",
+      "entry_hash": "c6241005e0f7d3d41687c7e793adb9ef439e2e151105ab4be36968377e2fc05a"
     }
   ],
   "cover_numbers": {
-    "claims_checked": 4,
-    "patches_knitted": 2,
-    "coal": 2,
+    "claims_checked": 7,
+    "patches_knitted": 4,
+    "coal": 3,
     "unverified_claims": 0
   }
 }

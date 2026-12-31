@@ -1,6 +1,6 @@
 # NO RECEIPT, NO SLEIGH
 *My agent knits proof. Or coal.*
-**1 boss · 1 Sprite · GitHub connector · 0 unverified claims**
+**7 claims checked · 4 patches knitted · 3 coal · 0 unverified claims**
 
 A personal agent living in a Fly Sprite (`hackmas-1`) audits "done" claims
 through the Sprites GitHub connector (no token inside the sprite). A claim
